@@ -1,0 +1,6 @@
+{
+  "name": "DuelMakan",
+  "description": "Aplikasi turnamen 1 lawan 1 yang membantu memutuskan mau makan apa secara cepat, ringan, dan bebas bingung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
