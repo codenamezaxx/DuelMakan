@@ -20,17 +20,34 @@ export const metadata: Metadata = {
   title: 'DuelMakan — Adu Menu, Langsung Makan',
   description:
     'Aplikasi turnamen 1 lawan 1 yang membantu memutuskan mau makan apa secara cepat, ringan, dan bebas bingung.',
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: '16x16 32x32 48x48' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: '/apple-icon.png',
+  },
   openGraph: {
     title: 'DuelMakan — Adu Menu, Langsung Makan',
     description:
       'Aplikasi turnamen 1 lawan 1 yang membantu memutuskan mau makan apa secara cepat, ringan, dan bebas bingung.',
     type: 'website',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'DuelMakan — Adu Menu, Langsung Makan',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'DuelMakan — Adu Menu, Langsung Makan',
     description:
       'Aplikasi turnamen 1 lawan 1 yang membantu memutuskan mau makan apa secara cepat, ringan, dan bebas bingung.',
+    images: ['/og-image.png'],
   },
 };
 
